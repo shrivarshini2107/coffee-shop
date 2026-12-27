@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House - Settings</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Georgia, serif; background: #ede6df; min-height: 100vh; display: flex; }
+    aside, nav { background: #6b3a28; }
+    aside { width: 180px; display: flex; flex-direction: column; gap: 28px; padding: 24px; }
+    aside a, aside b, nav a { color: #fff; text-decoration: none; }
+    .right { flex: 1; }
+    nav { display: flex; justify-content: space-around; padding: 24px; }
+    main { padding: 24px; }
+    .box { display: flex; flex-wrap: wrap; margin-top: 20px; }
+    .tabs { width: 180px; background: #e3d5d0; }
+    .tabs p { padding: 16px 32px; }
+    .tabs .active { background: #6b3a28; color: #fff; }
+    form { flex: 1; min-width: 320px; max-width: 640px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 20px; background: #f3f2ee; }
+    form img { width: 160px; height: 160px; object-fit: cover; }
+    label { display: block; margin-bottom: 10px; }
+    input { display: block; width: 100%; margin-top: 4px; padding: 8px; border: 0; background: #e4e4e0; font: inherit; }
+    button { padding: 10px; border: 0; font: inherit; cursor: pointer; }
+    button[type=submit] { background: #6b3a28; color: #fff; }
+  </style>
+</head>
+<body>
+  <aside>
+    <b>Coffee house</b>
+    <a href="admin.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="offers.html">Offers</a>
+    <a href="customers.html">Customers</a>
+    <a href="reports.html">Report</a>
+    <a href="settings.html">Settings</a>
+    <a href="index.html">Logout</a>
+  </aside>
+  <div class="right">
+    <nav>
+      <a href="landing.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="#">About</a>
+      <a href="offers.html">Offers</a>
+      <a href="#">Contact</a>
+    </nav>
+    <main>
+      <h1>Settings</h1>
+      <p>Manage your account and shop performance</p>
+      <div class="box">
+        <div class="tabs">
+          <p class="active">Profile</p>
+          <p>Security</p>
+          <p>Notification</p>
+          <p>Appearance</p>
+          <p>Language</p>
+          <p>About</p>
+        </div>
+        <form onsubmit="alert('Changes saved (demo)'); return false;">
+          <div>
+            <h3>Profile Information</h3><br>
+            <img src="coffee shop/image/cap.png" alt="Shop photo">
+          </div>
+          <div>
+            <label>Shop Name <input value="Coffee House"></label>
+            <label>Email Address <input type="email" value="coffeehouse@gmail.com"></label>
+            <label>Phone number <input type="tel" value="8489254328"></label>
+          </div>
+          <div>
+            <h3>Preference</h3><br>
+            <label>Currency <input value="INR"></label>
+          </div>
+          <label>Time Zone <input value="Asia/Kolkata"></label>
+          <button type="reset">Reset</button>
+          <button type="submit">Save changes</button>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

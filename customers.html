@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House - Customers</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #ede6df; min-height: 100vh; display: flex; }
+    aside, nav { background: #6b3a28; }
+    aside { width: 180px; display: flex; flex-direction: column; gap: 32px; padding: 20px; }
+    a, aside b { color: #fff; text-decoration: none; }
+    .right { flex: 1; }
+    nav { display: flex; justify-content: space-around; padding: 20px; }
+    main { padding: 24px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    input { padding: 8px 12px; border: 0; }
+    #add { display: block; margin: 40px auto 16px; padding: 14px 48px; background: #a06b4c; color: #fff; border: 0; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; text-align: left; background: #ccd1d3; }
+    th, td { padding: 14px; }
+    th { background: #a06b4c; color: #fff; }
+    td button { border: 0; background: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <aside>
+    <b>coffee House</b>
+    <a href="admin.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="offers.html">Offers</a>
+    <a href="customers.html">Customers</a>
+    <a href="#">Reports</a>
+    <a href="#">Settings</a>
+    <a href="index.html">Logout</a>
+  </aside>
+  <div class="right">
+    <nav>
+      <a href="landing.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="offers.html">Offers</a>
+      <a href="#">Contact</a>
+    </nav>
+    <main>
+      <header>
+        <div><h1>👥 Customers</h1><p>Our valued customer</p></div>
+        <input id="search" placeholder="Search customer">
+      </header>
+      <button id="add">+Add customer</button>
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Email</th><th>Action</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </main>
+  </div>
+  <script>
+    const rows = document.getElementById('rows');
+    let next = 1;
+
+    function addRow(name, phone, email) {
+      const tr = rows.insertRow();
+      ['C00' + next++, name, phone, email].forEach(v => tr.insertCell().textContent = v);
+      const del = document.createElement('button');
+      del.textContent = '🗑️';
+      del.onclick = () => { if (confirm('Delete ' + name + '?')) tr.remove(); };
+      tr.insertCell().append(del);
+    }
+
+    addRow('Shri', '9600903354', 'sri210@gmail.com');
+    addRow('Arvind', '6600563354', 'dave@gmail.com');
+    addRow('Ajay', '6379603735', 'Ajay@gmail.com');
+    addRow('Varun', '8489254145', 'varun@gmail.com');
+
+    document.getElementById('add').onclick = () => {
+      const name = prompt('Name');
+      if (!name) return;
+      addRow(name, prompt('Phone') || '-', prompt('Email') || '-');
+    };
+
+    document.getElementById('search').oninput = e => {
+      const q = e.target.value.toLowerCase();
+      for (const tr of rows.rows) tr.hidden = !tr.textContent.toLowerCase().includes(q);
+    };
+  </script>
+</body>
+</html>5

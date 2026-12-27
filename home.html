@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House - Home</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; color: #fff; min-height: 100vh; display: flex; flex-direction: column; }
+    nav, footer { background: #6b3420; display: flex; flex-wrap: wrap; gap: 24px; padding: 16px 32px; }
+    nav b { margin-right: auto; }
+    nav a { color: #fff; text-decoration: none; }
+    nav a.active { background: #fff; color: #222; padding: 0 4px; }
+    .hero { flex: 1; min-height: 400px; position: relative; background: url("coffee shop/image/coffee.jpg") center / cover; }
+     .hero p { position: absolute; top: 40%; left: 40%; max-width: 280px; font-style: italic; font-size: 1.2rem; text-shadow: 0 1px 4px #000; }
+    .hero button { position: absolute; bottom: 24px; right: 32px; padding: 12px 32px; border: 0; font-weight: 700; cursor: pointer; }
+    footer { justify-content: space-around; }
+  </style>
+</head>
+<body>
+  <nav>
+    <b>coffee house</b>
+    <a href="home.html" class="active">home</a>
+    <a href="#">about</a>
+    <a href="#">menu</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+  </nav>
+  <main class="hero">
+    <p>Experience the perfect blend of taste, aroma &amp; happiness</p>
+    <button>Explore Menu</button>
+  </main>
+  <footer>
+    <span>Premium coffee beans</span>
+    <span>Freshly Brewed</span>
+    <span>Best Quality</span>
+    <span>Happy Customers</span>
+  </footer>
+</body>
+</html>

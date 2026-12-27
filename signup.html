@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House - Sign up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <img class="photo" src="coffee shop/image/coffee.jpg" alt="Coffee">
+    <section class="panel">
+      <h2>Create account</h2>
+      <form onsubmit="if (pass.value !== confirm2.value) { alert('Passwords do not match'); return false; }">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="✉️ Email address" required>
+        <input type="password" id="pass" placeholder="🔒 Password" required>
+        <input type="password" id="confirm2" placeholder="🔒 Confirm password" required>
+        <button type="submit" class="login">Sign up</button>
+      </form>
+      <p>Already have an account? <a href="index.html">Login</a></p>
+    </section>
+  </main>
+</body>
+</html>

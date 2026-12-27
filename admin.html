@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House - Admin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { display: flex; min-height: 100vh; background: #ece0d4; font-family: Georgia, serif; }
+    aside { width: 180px; background: #4a1f24; padding: 24px 16px; display: flex; flex-direction: column; gap: 20px; }
+    aside h2 { color: #fff; font: 1.3rem 'Pacifico', cursive; }
+    aside a { color: #fff; text-decoration: none; padding: 6px 10px; }
+    aside a.active { background: #eee; color: #222; }
+    main { flex: 1; padding: 20px; }
+    h1 { text-align: right; color: #8a5a3b; font: 2rem 'Pacifico', cursive; }
+    .banner { height: 320px; margin: 10px 0 20px; padding-top: 12px; text-align: center; color: #fff; font-size: 1.6rem; text-shadow: 0 1px 4px #000; background: url("coffee shop/image/coffee.jpg") right / cover; }
+    .cards { display: flex; flex-wrap: wrap; gap: 16px; }
+    .cards div { flex: 1; min-width: 130px; background: #f7f3ef; padding: 16px; text-align: center; }
+  </style>
+</head>
+<body>
+  <aside>
+    <h2>Coffee house</h2>
+    <a href="#" class="active">Home</a>
+    <a href="#">Offers</a>
+    <a href="#">Customers</a>
+    <a href="#">Reports</a>
+    <a href="#">Settings</a>
+  </aside>
+  <main>
+    <p>Welcome Back, Admin!</p>
+    <h1>COFFEE house</h1>
+    <div class="banner">Good coffee. Good Mood</div>
+    <section class="cards">
+      <div>☕<br>250<br>Orders</div>
+      <div>👥<br>1.2k<br>Customers</div>
+      <div>📈<br>₹48,500<br>Revenue</div>
+      <div>⭐<br>4.9<br>Rating</div>
+    </section>
+  </main>
+</body>
+</html>

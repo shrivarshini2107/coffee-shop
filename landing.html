@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Georgia, serif; background: #f3ece5; min-height: 100vh; display: flex; flex-direction: column; }
+    nav { background: #4a1f1a; display: flex; flex-wrap: wrap; gap: 32px; padding: 14px 32px; color: #fff; }
+    nav b { font-family: 'Pacifico', cursive; margin-right: auto; }
+    nav a { color: #fff; text-decoration: none; }
+    .hero { flex: 1; min-height: 420px; position: relative; color: #fff; background: url("coffee shop/image/coffee.jpg") center / cover; }
+    .hero h1 { position: absolute; top: 24px; left: 48px; font: 2rem 'Pacifico', cursive; text-shadow: 0 1px 4px #000; }
+    .hero h1 span { display: block; margin-left: 80px; }
+    .hero button { position: absolute; top: 55%; left: 30%; padding: 10px 24px; border: 0; background: #6b4a3a; color: #fff; cursor: pointer; }
+    .stats { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 16px; padding: 20px; text-align: center; }
+  </style>
+</head>
+<body>
+  <nav>
+    <b>Coffee house</b>
+    <a href="#">Home</a>
+    <a href="landing.html">Home</a>
+<a href="index.html">Login</a>
+    <a href="#">Menu</a>
+    <a href="#">About</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+  </nav>
+  <main class="hero">
+    <h1>Good coffee <span>good mood!</span></h1>
+    <button>Explore Menu</button>
+  </main>
+  <section class="stats">
+    <div>☕<br>240+<br>Total Orders</div>
+    <div>👥<br>1.2k+<br>Happy Customers</div>
+    <div>📈<br>48,500+<br>Total Revenue</div>
+    <div>⭐<br>4.8<br>Customer Rating</div>
+  </section>
+</body>
+</html>

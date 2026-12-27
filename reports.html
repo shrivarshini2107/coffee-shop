@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee House - Reports</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Roboto Mono', monospace; background: #ede3d6; min-height: 100vh; display: flex; }
+    aside { width: 190px; background: #6b3a28; display: flex; flex-direction: column; gap: 28px; padding: 24px; }
+    aside a, aside b { color: #fff; text-decoration: none; }
+    aside b { font-family: 'Pacifico', cursive; }
+    main { flex: 1; }
+    .top { height: 80px; background: #6b3a28; }
+    .content { padding: 20px; }
+    .cards { display: flex; flex-wrap: wrap; gap: 40px; margin: 20px 0; }
+    .cards div { width: 180px; padding: 20px; text-align: center; background: #f3eee8; }
+    .chart { max-width: 500px; padding: 20px 20px 36px; background: #f3eee8; }
+    .bars { display: flex; align-items: flex-end; justify-content: space-around; height: 250px; margin-top: 30px; }
+    .bars div { width: 48px; background: #a9a9a9; position: relative; }
+    .bars span { position: absolute; top: 100%; width: 100%; text-align: center; font-size: 0.75rem; }
+  </style>
+</head>
+<body>
+  <aside>
+    <b>Coffee house</b>
+    <a href="admin.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="offers.html">Offers</a>
+    <a href="customers.html">Customers</a>
+    <a href="reports.html">Report</a>
+    <a href="#">Settings</a>
+    <a href="index.html">Logout</a>
+  </aside>
+  <main>
+    <div class="top"></div>
+    <div class="content">
+      <h1>Reports</h1>
+      <p>View your shop performance</p>
+      <section class="cards">
+        <div>☕<br>250<br>Orders</div>
+        <div>👥<br>1.2k<br>Customers</div>
+        <div>📈<br>₹48,500<br>Revenue</div>
+      </section>
+      <section class="chart">
+        <h3>Sales Report</h3>
+        <div class="bars">
+          <div style="height: 30%"><span>Jan</span></div>
+          <div style="height: 50%"><span>Feb</span></div>
+          <div style="height: 70%"><span>March</span></div>
+          <div style="height: 65%"><span>April</span></div>
+          <div style="height: 95%"><span>May</span></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
