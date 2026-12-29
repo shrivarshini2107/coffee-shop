@@ -11,7 +11,6 @@
     nav { background: #6b3420; display: flex; flex-wrap: wrap; gap: 32px; padding: 14px 32px; }
     nav b { color: #fff; font-family: 'Pacifico', cursive; margin-right: auto; }
     nav a { color: #fff; text-decoration: none; }
-    nav a.active { background: #fff; color: #222; padding: 0 4px; }
     h1 { font: 2rem 'Pacifico', cursive; margin-top: 20px; }
     .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 48px; max-width: 800px; margin: 24px auto; }
     .item { width: 160px; }
@@ -22,21 +21,25 @@
 <body>
   <nav>
     <b>coffee house</b>
-    <a href="landing.html">Home</a>
-    <a href="menu.html" class="active">Menu</a>
-    <a href="#">About</a>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
     <a href="offers.html">Offers</a>
-    <a href="#">Contact</a>
   </nav>
   <h1>OUR COFFEE MENU</h1>
   <p>Choose your favourite coffee</p>
   <main class="menu">
-    <div class="item"><img src="coffee shop/image/cappuccinoc:\Users\Admin\Downloads\Steaming Coffee and Scattered Beans.png
-        " alt="Cappuccino"><p>Cappuccino<br>₹120</p><button>Order Now</button></div>
+    <div class="item"><img src="coffee shop/image/cap.png" alt="Cappuccino"><p>Cappuccino<br>₹120</p><button>Order Now</button></div>
     <div class="item"><img src="coffee shop/image/coldcoffee.png" alt="Cold Coffee"><p>Cold Coffee<br>₹130</p><button>Order Now</button></div>
     <div class="item"><img src="coffee shop/image/icecoffee.png" alt="Ice Coffee"><p>Ice Coffee<br>₹140</p><button>Order Now</button></div>
     <div class="item"><img src="coffee shop/image/mocha.png" alt="Mocha"><p>Mocha<br>₹150</p><button>Order Now</button></div>
     <div class="item"><img src="coffee shop/image/blackcoffee.png" alt="Black Coffee"><p>Black Coffee<br>₹80</p><button>Order Now</button></div>
   </main>
+  <script>
+    document.querySelectorAll('.item button').forEach(function (button) {
+      button.onclick = function () {
+        alert(button.parentElement.querySelector('img').alt + ' ordered! (demo)');
+      };
+    });
+  </script>
 </body>
 </html>
