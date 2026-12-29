@@ -11,7 +11,6 @@
     nav { background: #6b3420; display: flex; flex-wrap: wrap; gap: 32px; padding: 14px 32px; }
     nav b { color: #fff; font-family: 'Pacifico', cursive; margin-right: auto; }
     nav a { color: #fff; text-decoration: none; }
-    nav a.active { background: #fff; color: #222; padding: 0 4px; }
     h1 { margin-top: 24px; font-weight: 400; }
     .offers { display: flex; flex-wrap: wrap; justify-content: center; gap: 48px; margin: 32px auto; }
     .item img { display: block; width: 160px; height: 160px; object-fit: cover; }
@@ -22,16 +21,15 @@
 <body>
   <nav>
     <b>Coffee House</b>
-    <a href="landing.html">Home</a>
+    <a href="home.html">Home</a>
     <a href="menu.html">Menu</a>
-    <a href="offers.html" class="active">Offers</a>
-    <a href="#">Customer</a>
+    <a href="offers.html">Offers</a>
   </nav>
   <h1>Our Offers</h1>
   <main class="offers">
-    <div class="item"><span>30% off</span><img src="coffee shop/image/cappuccino.png" alt="Cappuccino"><p>Cappuccino<br><s>₹120</s> ₹96</p><button>Order Now</button></div>
-    <div class="item"><span>20% off</span><img src="coffee shop/image/coldcoffee.png" alt="Cold Coffee"><p>Cold Coffee<br><s>₹130</s> ₹98</p><button>Order Now</button></div>
-    <div class="item"><span>15% off</span><img src="coffee shop/image/mocha.png" alt="Mocha"><p>Mocha<br><s>₹150</s> ₹90</p><button>Order Now</button></div>
+    <div class="item"><span>30% off</span><img src="coffee shop/image/cap.png" alt="Cappuccino"><p>Cappuccino<br><s>₹120</s> ₹96</p><button onclick="alert('Cappuccino ordered! (demo)')">Order Now</button></div>
+    <div class="item"><span>20% off</span><img src="coffee shop/image/coldcoffee.png" alt="Cold Coffee"><p>Cold Coffee<br><s>₹130</s> ₹98</p><button onclick="alert('Cold Coffee ordered! (demo)')">Order Now</button></div>
+    <div class="item"><span>15% off</span><img src="coffee shop/image/mocha.png" alt="Mocha"><p>Mocha<br><s>₹150</s> ₹90</p><button onclick="alert('Mocha ordered! (demo)')">Order Now</button></div>
   </main>
 </body>
 </html>
